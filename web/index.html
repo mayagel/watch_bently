@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <title>3SM Viewer</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1 id="project-title">Loading…</h1>
+      <div class="dropdowns">
+        <label class="input-group">
+          <span>Viewer</span>
+          <select id="viewer-select" disabled></select>
+        </label>
+        <label class="input-group">
+          <span>Model</span>
+          <select id="model-select" disabled></select>
+        </label>
+      </div>
+      <div class="help-links" id="help-links"></div>
+    </header>
+    <main>
+      <div id="viewer-container">
+        <div id="loading-overlay">Preparing viewer…</div>
+      </div>
+      <aside id="model-metadata"></aside>
+    </main>
+    <script type="module" src="/static/main.js"></script>
+  </body>
+</html>
+

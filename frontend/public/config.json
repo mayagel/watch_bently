@@ -1,0 +1,71 @@
+{
+  "projectName": "3SM Web Viewer",
+  "defaultViewer": "threejs",
+  "viewers": {
+    "threejs": {
+      "label": "Three.js (glTF/GLB)",
+      "description": "Render meshes that were converted to the glTF/GLB format. Place the converted file under the path configured in each model's `sources['threejs']['uri']` value."
+    },
+    "cesium": {
+      "label": "CesiumJS (3D Tiles)",
+      "description": "Render 3D Tiles tilesets produced from the 3SM model. You can either host the tileset locally (configure `uri`) or point to an asset uploaded to Cesium ion (configure `ionAssetId`)."
+    }
+  },
+  "models": [
+    {
+      "id": "a-8873-mausoleum-3sm",
+      "title": "A-8873 Mausoleum 3SM",
+      "original": "3sm_data/A-8873 Mausoleum 3SM/A-8873 Mausoleum 3SM.3sm",
+      "sources": {
+        "threejs": {
+          "type": "file",
+          "uri": "converted/a-8873-mausoleum-3sm/scene.glb",
+          "available": false
+        },
+        "cesium": {
+          "type": "tileset",
+          "uri": "converted/a-8873-mausoleum-3sm/tileset.json",
+          "ionAssetId": null,
+          "available": true
+        }
+      }
+    },
+    {
+      "id": "a-9044-nahal-zalmon-mill-3sm",
+      "title": "A-9044 Nahal Zalmon Mill 3SM",
+      "original": "3sm_data/A-9044 Nahal Zalmon Mill 3SM/A-9044 Nahal Zalmon Mill 3SM.3sm",
+      "sources": {
+        "threejs": {
+          "type": "file",
+          "uri": "converted/a-9044-nahal-zalmon-mill-3sm/scene.glb",
+          "available": false
+        },
+        "cesium": {
+          "type": "tileset",
+          "uri": "converted/a-9044-nahal-zalmon-mill-3sm/tileset.json",
+          "ionAssetId": null,
+          "available": false
+        }
+      }
+    }
+  ],
+  "cesium": {
+    "ionAccessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiI0YjljZmUxMi0yM2VmLTQyZDctYjM0OS1mYTM0MWMyMTc1YjEiLCJpZCI6MzU4ODU2LCJpYXQiOjE3NjI3NjMyNTN9.xLnyuhrGD_z2JbgrUrcMH-tLeCb-NqvAkbwhIG3jAEw",
+    "tilesetRoot": "converted"
+  },
+  "staticBundles": {
+    "threejs": {
+      "three": "https://unpkg.com/three@0.158.0/build/three.min.js",
+      "gltfLoader": "https://unpkg.com/three@0.158.0/examples/js/loaders/GLTFLoader.js",
+      "orbitControls": "https://unpkg.com/three@0.158.0/examples/js/controls/OrbitControls.js"
+    },
+    "cesium": {
+      "script": "https://cesium.com/downloads/cesiumjs/releases/1.115/Build/Cesium/Cesium.js",
+      "styles": "https://cesium.com/downloads/cesiumjs/releases/1.115/Build/Cesium/Widgets/widgets.css"
+    }
+  },
+  "helpLinks": {
+    "threejsConversion": "https://cesium.com/blog/2020/10/12/reality-capture-to-3d-tiles/",
+    "cesiumTiles": "https://cesium.com/learn/3d-tiles/"
+  }
+}
